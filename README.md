@@ -1,6 +1,6 @@
 # Sterile brook-trout surrogates producing Arctic charr sperm to compress generation time
 
-**Institution(s) / Lab:** The University of Sheffield & Dunning Lab  
+**Institution(s) / Lab:** The University of Glasgow & Parsons lab 
 **Contacts:** Postdoc/Technician Name & Email  
 **External code repository (if applicable):** Link to Lab GitHub Repo or `Hosted in this repo`  
 **ENA BioProject accession (if applicable):** `Pending (e.g. PRJEBXXXXXX)`
