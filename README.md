@@ -1,4 +1,4 @@
-# Faster-adapting marram grass for dune defence
+# Sterile brook-trout surrogates producing Arctic charr sperm to compress generation time
 
 **Institution(s) / Lab:** The University of Sheffield & Dunning Lab  
 **Contacts:** Postdoc/Technician Name & Email  
